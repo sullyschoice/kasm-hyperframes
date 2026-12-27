@@ -28,6 +28,7 @@ apt-get install -y --no-install-recommends \
         git \
         imagemagick \
         jq \
+        nomacs \
         python3-venv \
         ripgrep \
         unzip \

@@ -20,6 +20,7 @@ Both can be reopened from the desktop icons. Without persistent profiles your si
 - Claude Code and Node.js 24
 - chrome-headless-shell and FFmpeg for rendering, whisper.cpp for transcription, Kokoro for local voiceovers (speech models download on first use)
 - git, gh, jq, ripgrep, ImageMagick
+- nomacs image viewer, the default for image files
 - Everything in Kasm's Ubuntu Noble desktop image: Chrome, Firefox, GIMP, VLC, VS Code, OnlyOffice and more
 
 A GPU is not required. HyperFrames needs shared memory for Chrome: use at least 512 MB (the Kasm default).
